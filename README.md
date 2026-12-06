@@ -14,6 +14,6 @@ A clean, synthesizable, parameterized N-bit adder module written in Verilog with
 fpga-parameterized-adder/
 ├── README.md
 ├── src/
-│   └── adder.v          # Parameterized N-bit adder RTL module
+│   └── adder.v          
 └── tb/
-    └── adder_tb.v       # Self-checking testbench
+    └── adder_tb.v       
