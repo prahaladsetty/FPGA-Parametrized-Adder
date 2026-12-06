@@ -1,0 +1,16 @@
+# Simulation outputs
+*.vvp
+*.vcd
+
+# Vivado build outputs, project files, and logs
+build/
+*.jou
+*.log
+*.str
+*.xpr
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
